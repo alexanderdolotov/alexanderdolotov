@@ -2,10 +2,6 @@
 
 **Machine learning and platform engineer.** 15 years building complete systems end to end — data acquisition, training infrastructure, models, serving, and monitoring.
 
-Currently a Senior Data Engineer at Workstream, building production ML and semantic-layer infrastructure. Previously built an enterprise data platform from scratch, including a 100K-line code-generation engine and a DAG-based job scheduler that independently arrived at what dbt and Airflow later standardized.
-
-Based in BC, Canada. Open to U.S. relocation — Canadian citizen, TN visa eligible.
-
 ---
 
 ## What I'm working on
