@@ -44,7 +44,7 @@ Research evaluating open-weight LLMs against market-derived labels using strict 
 * Diagnosed and documented cross-model failure modes related to label-vocabulary priors under weak task signals.
 * **Stack:** PyTorch · Unsloth · Ray · MLflow · ClickHouse · Prometheus/Grafana
 
-### 🤖 [Agentic LLM System](https://www.google.com/search?q=https://github.com/alexanderdolotov/openrpg)
+### 🤖 [Agentic LLM System](https://github.com/alexanderdolotov/openrpg)
 
 Autonomous agent framework prioritizing execution reliability.
 
@@ -52,7 +52,7 @@ Autonomous agent framework prioritizing execution reliability.
 * Architected a planner-executor agent framework decoupling high-level reasoning from tactical execution.
 * Implemented a strict target registry system to handle unrecognized identifiers programmatically, eliminating hallucinations.
 
-### 📊 [Econometrics & Panel Data Analysis](https://www.google.com/search?q=https://github.com/alexanderdolotov/meritocracy_project)
+### 📊 [Econometrics & Panel Data Analysis](https://github.com/alexanderdolotov/meritocracy_project)
 
 Pre-registered econometric study analyzing wealth inequality and norm violations.
 
