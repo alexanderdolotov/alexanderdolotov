@@ -1,45 +1,67 @@
 # Alex Dolotov
 
-**Machine learning and platform engineer.** 15 years building complete systems end to end — data acquisition, training infrastructure, models, serving, and monitoring.
+[LinkedIn](https://www.linkedin.com/in/alexdolotov/) · [GitHub](https://github.com/alexanderdolotov) · [tesseractanalytics.ai](https://tesseractanalytics.ai)
+
+Machine learning and platform engineer with 15 years of experience building complete data and ML systems end-to-end.
+
+* **Data Architecture:** Engineered enterprise data platforms, DAG-based schedulers, and entity resolution systems for million-record graphs.
+* **Applied ML & GenAI:** Deployed semantic layers, developed natural-language-to-SQL engines, and fine-tuned open-weight LLMs for structured extraction.
+* **Quantitative Systems:** Architected systematic market-neutral equity strategies processing terabytes of data with live execution.
+* **Statistical Modeling:** Applied econometrics and custom time-series forecasting to production systems, incorporating fixed-effects panel methods and significance testing.
+* **Technical Leadership:** Built and managed engineering teams from the ground up, authoring enterprise architecture, data modeling standards, and SLA frameworks.
 
 ---
 
-## What I'm working on
+## Selected Projects
 
 ### 📊 [Open Terminal](https://github.com/alexanderdolotov/open-terminal)
-An open-source, Bloomberg-style financial research platform for individual investors. Live multi-user web app over SEC filings for 10,000+ public companies.
 
-- Natural-language-to-SQL over DuckDB, grounded in a YAML semantic layer that encodes table grain, join paths, and dialect-specific hints to suppress common LLM failure modes
-- Self-hosted open-weight LLMs for structured extraction from 10-K filings
-- ClickHouse batch preprocessing → Parquet → embedded DuckDB for millisecond live queries
-- Flask/Gunicorn behind CloudFront and WAF, with thread-local connections and load-shedding on background writes
+Live multi-user financial research platform over SEC filings for 10,000+ public companies.
 
-**Stack:** Python · DuckDB · ClickHouse · Flask · Ollama · AWS
+* Built a natural-language-to-SQL engine over DuckDB grounded in a YAML semantic layer encoding table grain, join paths, and dialect-specific hints to suppress LLM failure modes.
+* Deployed self-hosted open-weight LLMs for structured extraction and classification from 10-K filings.
+* Architected a low-latency pipeline: ClickHouse batch preprocessing → Parquet → embedded DuckDB.
+* Configured Flask/Gunicorn behind CloudFront and WAF with thread-local connections and load-shedding.
+* **Stack:** Python · DuckDB · ClickHouse · Flask · Ollama · AWS
 
----
+### 📈 [ML StatArb Platform](https://tesseractanalytics.ai/statarb.html)
+
+Systematic market-neutral equity strategy spanning a 12,000-ticker universe.
+
+* Engineered the complete ML and data stack, acquiring and normalizing 25 years of minute-resolution market data.
+* Developed a signal combining deep neural networks, LightGBM, and KNN retrieval over PCA-whitened embeddings.
+* Built a live execution system logging all signals and trades in PostgreSQL, processing 10 TB of data per training epoch.
+* Deployed containerized monitoring via Kubernetes, instrumented with Prometheus and Grafana.
+* **Stack:** Python · PyTorch · PostgreSQL · Kubernetes · Docker
 
 ### 🔬 [Market-Labeled LLM Fine-Tuning](https://github.com/alexanderdolotov/llm_financial_news_market_data)
-Research on whether financial news text predicts price direction — with labels derived from **actual next-day price reaction** rather than human sentiment annotation.
 
-- 205K+ articles labeled from market data via ClickHouse, LLM-based ticker disambiguation, and price-scaffold joins handling weekends, holidays, and pre/post-market publication
-- LoRA fine-tunes of Llama-3.2-3B and Qwen3-4B, evaluated against naive majority-class and zero-shot baselines on strict temporal holdouts
-- AUC with confidence intervals, significance testing, and multiple-comparison correction throughout
-- **Findings are largely negative, and reported as such** — including a cross-model failure mode where both base models collapse toward their pretrained label-vocabulary prior in opposite directions
+Research evaluating open-weight LLMs against market-derived labels using strict temporal holdouts.
 
-**Stack:** PyTorch · Unsloth · Ray · MLflow · ClickHouse · Prometheus/Grafana
+* Engineered a pipeline mapping 205K+ financial articles to next-day price reactions via ClickHouse, replacing human annotation.
+* Fine-tuned Llama-3.2-3B and Qwen3-4B against zero-shot baselines on temporal holdouts (2021–2024 train, 2025–2026 test).
+* Evaluated models using AUC, multiple-comparison-corrected precision sweeps, and significance testing.
+* Diagnosed and documented cross-model failure modes related to label-vocabulary priors under weak task signals.
+* **Stack:** PyTorch · Unsloth · Ray · MLflow · ClickHouse · Prometheus/Grafana
+
+### 🤖 [Agentic LLM System](https://www.google.com/search?q=https://github.com/alexanderdolotov/openrpg)
+
+Autonomous agent framework prioritizing execution reliability.
+
+* Fine-tuned Llama-3.2-3B using LoRA, increasing schema-constrained tool-calling accuracy from 74% to 82%.
+* Architected a planner-executor agent framework decoupling high-level reasoning from tactical execution.
+* Implemented a strict target registry system to handle unrecognized identifiers programmatically, eliminating hallucinations.
+
+### 📊 [Econometrics & Panel Data Analysis](https://www.google.com/search?q=https://github.com/alexanderdolotov/meritocracy_project)
+
+Pre-registered econometric study analyzing wealth inequality and norm violations.
+
+* Analyzed 322K+ survey responses across 104 countries using weighted least squares regression.
+* Applied country and wave fixed effects, cluster-robust standard errors, and cross-level interactions.
+* Validated primary hypotheses using Holm-corrected confirmatory family tests and documented effect sizes.
 
 ---
 
-## Also
+## Technical Stack
 
-**ML StatArb** — a systematic market-neutral equity platform over a 12,000-ticker universe, combining deep neural networks with nearest-neighbor retrieval over learned embeddings across 25 years of minute-resolution market data. Not open source; write-up at [tesseractanalytics.ai/statarb.html](https://tesseractanalytics.ai/statarb.html).
-
----
-
-## Tools I reach for
-
-`Python` `SQL` `PyTorch` `DuckDB` `ClickHouse` `Snowflake` `dbt` `Ray` `MLflow` `Docker` `AWS` `Linux`
-
----
-
-📫 [LinkedIn](https://www.linkedin.com/in/alexdolotov/) · [tesseractanalytics.ai](https://tesseractanalytics.ai)
+`Python` `SQL` `PyTorch` `DuckDB` `ClickHouse` `Snowflake` `dbt` `Ray` `MLflow` `Docker` `Kubernetes` `AWS` `Linux`
