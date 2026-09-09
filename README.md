@@ -47,7 +47,7 @@ Research evaluating open-weight LLMs against market-derived labels using strict 
 ### 🤖 [Agentic LLM System](https://github.com/alexanderdolotov/openrpg)
 
 Autonomous agent framework prioritizing execution reliability.
-
+* Fun open world RPG game hobby project where NPCs think and act for themselves using agentic LLM and interact with player and environment
 * Fine-tuned Llama-3.2-3B using LoRA, increasing schema-constrained tool-calling accuracy from 74% to 82%.
 * Architected a planner-executor agent framework decoupling high-level reasoning from tactical execution.
 * Implemented a strict target registry system to handle unrecognized identifiers programmatically, eliminating hallucinations.
